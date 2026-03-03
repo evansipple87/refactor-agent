@@ -1,0 +1,6 @@
+# Runtime dependencies (both required)
+click>=8.0.0      # CLI framework
+openai>=1.0.0     # OpenAI API client — optional if using urllib fallback
+
+# Development / testing (optional)
+# pytest>=7.0     # test runner (stdlib unittest works without it)
